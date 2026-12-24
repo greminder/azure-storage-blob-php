@@ -76,7 +76,7 @@ class BreakLeaseResult
      *
      * @return void
      */
-    protected function setLeaseTime($leaseTime)
+    protected function setLeaseTime($leaseTime): void
     {
         $this->_leaseTime = $leaseTime;
     }

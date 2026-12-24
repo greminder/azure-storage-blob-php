@@ -75,7 +75,7 @@ class ListBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSnapshot($snapshot)
+    public function setSnapshot($snapshot): void
     {
         $this->_snapshot = $snapshot;
     }
@@ -87,7 +87,7 @@ class ListBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeUncommittedBlobs($includeUncommittedBlobs)
+    public function setIncludeUncommittedBlobs($includeUncommittedBlobs): void
     {
         Validate::isBoolean($includeUncommittedBlobs);
         $this->_includeUncommittedBlobs = $includeUncommittedBlobs;
@@ -110,7 +110,7 @@ class ListBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeCommittedBlobs($includeCommittedBlobs)
+    public function setIncludeCommittedBlobs($includeCommittedBlobs): void
     {
         Validate::isBoolean($includeCommittedBlobs);
         $this->_includeCommittedBlobs = $includeCommittedBlobs;

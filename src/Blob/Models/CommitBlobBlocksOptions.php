@@ -61,7 +61,7 @@ class CommitBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentType($contentType)
+    public function setContentType($contentType): void
     {
         $this->_contentType = $contentType;
     }
@@ -83,7 +83,7 @@ class CommitBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentEncoding($contentEncoding)
+    public function setContentEncoding($contentEncoding): void
     {
         $this->_contentEncoding = $contentEncoding;
     }
@@ -105,7 +105,7 @@ class CommitBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentLanguage($contentLanguage)
+    public function setContentLanguage($contentLanguage): void
     {
         $this->_contentLanguage = $contentLanguage;
     }
@@ -127,7 +127,7 @@ class CommitBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentMD5($contentMD5)
+    public function setContentMD5($contentMD5): void
     {
         $this->_contentMD5 = $contentMD5;
     }
@@ -149,7 +149,7 @@ class CommitBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setCacheControl($cacheControl)
+    public function setCacheControl($cacheControl): void
     {
         $this->_cacheControl = $cacheControl;
     }
@@ -171,7 +171,7 @@ class CommitBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentDisposition($contentDisposition)
+    public function setContentDisposition($contentDisposition): void
     {
         $this->_contentDisposition = $contentDisposition;
     }
@@ -193,7 +193,7 @@ class CommitBlobBlocksOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMetadata(array $metadata = null)
+    public function setMetadata(?array $metadata = null): void
     {
         $this->_metadata = $metadata;
     }

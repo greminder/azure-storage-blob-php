@@ -69,7 +69,7 @@ class BlockList
      *
      * @return void
      */
-    public function addEntry($blockId, $type)
+    public function addEntry($blockId, $type): void
     {
         Validate::canCastAsString($blockId, 'blockId');
         Validate::isTrue(
@@ -90,7 +90,7 @@ class BlockList
      *
      * @return void
      */
-    public function addCommittedEntry($blockId)
+    public function addCommittedEntry($blockId): void
     {
         $this->addEntry($blockId, BlobBlockType::COMMITTED_TYPE);
     }
@@ -102,7 +102,7 @@ class BlockList
      *
      * @return void
      */
-    public function addUncommittedEntry($blockId)
+    public function addUncommittedEntry($blockId): void
     {
         $this->addEntry($blockId, BlobBlockType::UNCOMMITTED_TYPE);
     }
@@ -114,7 +114,7 @@ class BlockList
      *
      * @return void
      */
-    public function addLatestEntry($blockId)
+    public function addLatestEntry($blockId): void
     {
         $this->addEntry($blockId, BlobBlockType::LATEST_TYPE);
     }
@@ -158,13 +158,13 @@ class BlockList
      */
     public function toXml(XmlSerializer $xmlSerializer)
     {
-        $properties = array(XmlSerializer::ROOT_NAME => self::$xmlRootName);
-        $array      = array();
+        $properties = [XmlSerializer::ROOT_NAME => self::$xmlRootName];
+        $array      = [];
 
         foreach ($this->entries as $value) {
-            $array[] = array(
-                $value->getType() => $value->getBlockId()
-            );
+            $array[] = [
+                $value->getType() => $value->getBlockId(),
+            ];
         }
 
         return $xmlSerializer->serialize($array, $properties);

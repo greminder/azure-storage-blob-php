@@ -74,7 +74,7 @@ class CopyState
 
         $copyProgress = Utilities::tryGetValue($clean, 'copyprogress');
 
-        if (!is_null($copyProgress) && strpos($copyProgress, '/') !== false) {
+        if (!is_null($copyProgress) && str_contains($copyProgress, '/')) {
             $parts = explode('/', $copyProgress);
             $bytesCopied = intval($parts[0]);
             $totalBytes = intval($parts[1]);
@@ -112,7 +112,7 @@ class CopyState
         $result->setSource(Utilities::tryGetValue($clean, Resources::X_MS_COPY_SOURCE));
 
         $copyProgress = Utilities::tryGetValue($clean, Resources::X_MS_COPY_PROGRESS);
-        if (!is_null($copyProgress) && strpos($copyProgress, '/') !== false) {
+        if (!is_null($copyProgress) && str_contains($copyProgress, '/')) {
             $parts = explode('/', $copyProgress);
             $bytesCopied = intval($parts[0]);
             $totalBytes = intval($parts[1]);
@@ -143,7 +143,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setCopyId($copyId)
+    protected function setCopyId($copyId): void
     {
         $this->_copyId = $copyId;
     }
@@ -167,7 +167,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setCompletionTime($completionTime)
+    protected function setCompletionTime($completionTime): void
     {
         $this->_completionTime = $completionTime;
     }
@@ -191,7 +191,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setStatus($status)
+    protected function setStatus($status): void
     {
         $this->_status = $status;
     }
@@ -215,7 +215,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setStatusDescription($statusDescription)
+    protected function setStatusDescription($statusDescription): void
     {
         $this->_statusDescription = $statusDescription;
     }
@@ -239,7 +239,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setSource($source)
+    protected function setSource($source): void
     {
         $this->_source = $source;
     }
@@ -263,7 +263,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setBytesCopied($bytesCopied)
+    protected function setBytesCopied($bytesCopied): void
     {
         $this->_bytesCopied = $bytesCopied;
     }
@@ -287,7 +287,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setTotalBytes($totalBytes)
+    protected function setTotalBytes($totalBytes): void
     {
         $this->_totalBytes = $totalBytes;
     }

@@ -58,7 +58,7 @@ class GetContainerACLResult
         $publicAccess,
         $etag,
         \DateTime $lastModified,
-        array $parsed = null
+        ?array $parsed = null
     ) {
         $result = new GetContainerAclResult();
         $result->setETag($etag);
@@ -86,7 +86,7 @@ class GetContainerACLResult
      *
      * @return void
      */
-    protected function setContainerAcl(ContainerACL $containerACL)
+    protected function setContainerAcl(ContainerACL $containerACL): void
     {
         $this->containerACL = $containerACL;
     }
@@ -108,7 +108,7 @@ class GetContainerACLResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified)
+    protected function setLastModified(\DateTime $lastModified): void
     {
         $this->lastModified = $lastModified;
     }
@@ -130,7 +130,7 @@ class GetContainerACLResult
      *
      * @return void
      */
-    protected function setETag($etag)
+    protected function setETag($etag): void
     {
         $this->etag = $etag;
     }

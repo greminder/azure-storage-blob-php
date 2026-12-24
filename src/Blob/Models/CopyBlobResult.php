@@ -104,7 +104,7 @@ class CopyBlobResult
      *
      * @return void
      */
-    protected function setCopyId($copyId)
+    protected function setCopyId($copyId): void
     {
         $this->_copyId = $copyId;
     }
@@ -128,7 +128,7 @@ class CopyBlobResult
      *
      * @return void
      */
-    protected function setCopyStatus($copystatus)
+    protected function setCopyStatus($copystatus): void
     {
         $this->_copyStatus = $copystatus;
     }
@@ -150,7 +150,7 @@ class CopyBlobResult
      *
      * @return void
      */
-    protected function setETag($etag)
+    protected function setETag($etag): void
     {
         $this->_etag = $etag;
     }
@@ -172,7 +172,7 @@ class CopyBlobResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified)
+    protected function setLastModified(\DateTime $lastModified): void
     {
         $this->_lastModified = $lastModified;
     }

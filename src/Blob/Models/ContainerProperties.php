@@ -63,7 +63,7 @@ class ContainerProperties
      *
      * @return void
      */
-    public function setLastModified(\DateTime $lastModified)
+    public function setLastModified(\DateTime $lastModified): void
     {
         $this->lastModified = $lastModified;
     }
@@ -85,7 +85,7 @@ class ContainerProperties
      *
      * @return void
      */
-    public function setETag($etag)
+    public function setETag($etag): void
     {
         $this->etag = $etag;
     }
@@ -107,7 +107,7 @@ class ContainerProperties
      *
      * @return void
      */
-    public function setLeaseStatus($leaseStatus)
+    public function setLeaseStatus($leaseStatus): void
     {
         $this->leaseStatus = $leaseStatus;
     }
@@ -129,7 +129,7 @@ class ContainerProperties
      *
      * @return void
      */
-    public function setLeaseState($leaseState)
+    public function setLeaseState($leaseState): void
     {
         $this->leaseState = $leaseState;
     }
@@ -151,7 +151,7 @@ class ContainerProperties
      *
      * @return void
      */
-    public function setLeaseDuration($leaseDuration)
+    public function setLeaseDuration($leaseDuration): void
     {
         $this->leaseDuration = $leaseDuration;
     }
@@ -173,7 +173,7 @@ class ContainerProperties
      *
      * @return void
      */
-    public function setPublicAccess($publicAccess)
+    public function setPublicAccess($publicAccess): void
     {
         Validate::isTrue(
             PublicAccessType::isValid($publicAccess),

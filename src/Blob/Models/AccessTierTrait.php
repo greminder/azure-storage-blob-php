@@ -63,7 +63,7 @@ trait AccessTierTrait
      *
      * @return void
      */
-    public function setAccessTier($accessTier)
+    public function setAccessTier($accessTier): void
     {
         $this->accessTier = $accessTier;
     }

@@ -55,7 +55,7 @@ class CreateBlobSnapshotOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMetadata(array $metadata)
+    public function setMetadata(array $metadata): void
     {
         $this->_metadata = $metadata;
     }

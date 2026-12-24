@@ -62,7 +62,8 @@ class AppendBlockResult
         $result->setAppendOffset(
             intval(
                 Utilities::tryGetValueInsensitive(
-                    Resources::X_MS_BLOB_APPEND_OFFSET, $headers
+                    Resources::X_MS_BLOB_APPEND_OFFSET,
+                    $headers
                 )
             )
         );
@@ -70,7 +71,8 @@ class AppendBlockResult
         $result->setCommittedBlockCount(
             intval(
                 Utilities::tryGetValueInsensitive(
-                    Resources::X_MS_BLOB_COMMITTED_BLOCK_COUNT, $headers
+                    Resources::X_MS_BLOB_COMMITTED_BLOCK_COUNT,
+                    $headers
                 )
             )
         );
@@ -127,7 +129,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setEtag($etag)
+    protected function setEtag($etag): void
     {
         $this->etag = $etag;
     }
@@ -149,7 +151,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setLastModified($lastModified)
+    protected function setLastModified($lastModified): void
     {
         $this->lastModified = $lastModified;
     }
@@ -171,7 +173,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setContentMD5($contentMD5)
+    protected function setContentMD5($contentMD5): void
     {
         $this->contentMD5 = $contentMD5;
     }
@@ -193,7 +195,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setAppendOffset($appendOffset)
+    protected function setAppendOffset($appendOffset): void
     {
         $this->appendOffset = $appendOffset;
     }
@@ -215,7 +217,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setCommittedBlockCount($committedBlockCount)
+    protected function setCommittedBlockCount($committedBlockCount): void
     {
         $this->committedBlockCount = $committedBlockCount;
     }
@@ -237,7 +239,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    public function setRequestServerEncrypted($requestServerEncrypted)
+    public function setRequestServerEncrypted($requestServerEncrypted): void
     {
         $this->requestServerEncrypted = $requestServerEncrypted;
     }

@@ -56,7 +56,7 @@ class ListPageBlobRangesResult
      *
      * @return ListPageBlobRangesResult
      */
-    public static function create(array $headers, array $parsed = null)
+    public static function create(array $headers, ?array $parsed = null)
     {
         $result  = new ListPageBlobRangesResult();
         $headers = array_change_key_case($headers);
@@ -64,14 +64,14 @@ class ListPageBlobRangesResult
         $date          = $headers[Resources::LAST_MODIFIED];
         $date          = Utilities::rfc1123ToDateTime($date);
         $blobLength    = intval($headers[Resources::X_MS_BLOB_CONTENT_LENGTH]);
-        $rawRanges = array();
+        $rawRanges = [];
 
         if (!empty($parsed[Resources::XTAG_PAGE_RANGE])) {
             $parsed        = array_change_key_case($parsed);
             $rawRanges = Utilities::getArray($parsed[strtolower(RESOURCES::XTAG_PAGE_RANGE)]);
         }
 
-        $pageRanges = array();
+        $pageRanges = [];
         foreach ($rawRanges as $value) {
             $pageRanges[] = new Range(
                 intval($value[Resources::XTAG_RANGE_START]),
@@ -103,7 +103,7 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified)
+    protected function setLastModified(\DateTime $lastModified): void
     {
         Validate::isDate($lastModified);
         $this->_lastModified = $lastModified;
@@ -126,7 +126,7 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setETag($etag)
+    protected function setETag($etag): void
     {
         Validate::canCastAsString($etag, 'etag');
         $this->_etag = $etag;
@@ -149,7 +149,7 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setContentLength($contentLength)
+    protected function setContentLength($contentLength): void
     {
         Validate::isInteger($contentLength, 'contentLength');
         $this->_contentLength = $contentLength;
@@ -172,9 +172,9 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setRanges(array $pageRanges)
+    protected function setRanges(array $pageRanges): void
     {
-        $this->_pageRanges = array();
+        $this->_pageRanges = [];
         foreach ($pageRanges as $pageRange) {
             $this->_pageRanges[] = clone $pageRange;
         }

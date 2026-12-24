@@ -85,8 +85,8 @@ class ListBlobsResult
             Resources::QP_MARKER
         ));
 
-        $nextMarker =
-            Utilities::tryGetValue($parsed, Resources::QP_NEXT_MARKER);
+        $nextMarker
+            = Utilities::tryGetValue($parsed, Resources::QP_NEXT_MARKER);
 
         if ($nextMarker != null) {
             $result->setContinuationToken(
@@ -104,10 +104,10 @@ class ListBlobsResult
             $parsed,
             Resources::QP_DELIMITER
         ));
-        $blobs           = array();
-        $blobPrefixes    = array();
-        $rawBlobs        = array();
-        $rawBlobPrefixes = array();
+        $blobs           = [];
+        $blobPrefixes    = [];
+        $rawBlobs        = [];
+        $rawBlobPrefixes = [];
 
         if (is_array($parsed['Blobs'])
             && array_key_exists('Blob', $parsed['Blobs'])
@@ -126,7 +126,7 @@ class ListBlobsResult
                 )
             );
             $blob->setMetadata(
-                Utilities::tryGetValue($value, Resources::QP_METADATA, array())
+                Utilities::tryGetValue($value, Resources::QP_METADATA, [])
             );
 
             $blobs[] = $blob;
@@ -168,9 +168,9 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setBlobs(array $blobs)
+    protected function setBlobs(array $blobs): void
     {
-        $this->blobs = array();
+        $this->blobs = [];
         foreach ($blobs as $blob) {
             $this->blobs[] = clone $blob;
         }
@@ -193,9 +193,9 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setBlobPrefixes(array $blobPrefixes)
+    protected function setBlobPrefixes(array $blobPrefixes): void
     {
-        $this->blobPrefixes = array();
+        $this->blobPrefixes = [];
         foreach ($blobPrefixes as $blob) {
             $this->blobPrefixes[] = clone $blob;
         }
@@ -218,7 +218,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setPrefix($prefix)
+    protected function setPrefix($prefix): void
     {
         $this->prefix = $prefix;
     }
@@ -240,7 +240,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setDelimiter($delimiter)
+    protected function setDelimiter($delimiter): void
     {
         $this->delimiter = $delimiter;
     }
@@ -262,7 +262,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setMarker($marker)
+    protected function setMarker($marker): void
     {
         $this->marker = $marker;
     }
@@ -284,7 +284,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setMaxResults($maxResults)
+    protected function setMaxResults($maxResults): void
     {
         $this->maxResults = $maxResults;
     }
@@ -306,7 +306,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setContainerName($containerName)
+    protected function setContainerName($containerName): void
     {
         $this->containerName = $containerName;
     }

@@ -98,14 +98,13 @@ class BlobSharedAccessSignatureHelper extends SharedAccessSignatureHelper
         $contentEncoding = "",
         $contentLanguage = "",
         $contentType = ""
-    )
-    {
+    ) {
         // check that the resource name is valid.
         Validate::canCastAsString($signedResource, 'signedResource');
         Validate::notNullOrEmpty($signedResource, 'signedResource');
         Validate::isTrue(
-            $signedResource == Resources::RESOURCE_TYPE_BLOB ||
-            $signedResource == Resources::RESOURCE_TYPE_CONTAINER,
+            $signedResource == Resources::RESOURCE_TYPE_BLOB
+            || $signedResource == Resources::RESOURCE_TYPE_CONTAINER,
             \sprintf(
                 Resources::INVALID_VALUE_MSG,
                 '$signedResource',
@@ -160,7 +159,7 @@ class BlobSharedAccessSignatureHelper extends SharedAccessSignatureHelper
         Validate::canCastAsString($contentType, 'contentType');
 
         // construct an array with the parameters to generate the shared access signature at the account level
-        $parameters = array();
+        $parameters = [];
         $parameters[] = $signedPermissions;
         $parameters[] = $signedStart;
         $parameters[] = $signedExpiry;
@@ -188,9 +187,7 @@ class BlobSharedAccessSignatureHelper extends SharedAccessSignatureHelper
         // encode the signature as base64
         $sig = urlencode(base64_encode($signature));
 
-        $buildOptQueryStr = function ($string, $abrv) {
-            return $string === '' ? '' : $abrv . $string;
-        };
+        $buildOptQueryStr = fn($string, $abrv) => $string === '' ? '' : $abrv . $string;
         //adding all the components for account SAS together.
         $sas = 'sv=' . Resources::STORAGE_API_LATEST_VERSION;
         $sas .= '&sr=' . $signedResource;

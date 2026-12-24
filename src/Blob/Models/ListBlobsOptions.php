@@ -67,7 +67,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setPrefix($prefix)
+    public function setPrefix($prefix): void
     {
         Validate::canCastAsString($prefix, 'prefix');
         $this->_prefix = $prefix;
@@ -90,7 +90,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setDelimiter($delimiter)
+    public function setDelimiter($delimiter): void
     {
         Validate::canCastAsString($delimiter, 'delimiter');
         $this->_delimiter = $delimiter;
@@ -113,7 +113,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMaxResults($maxResults)
+    public function setMaxResults($maxResults): void
     {
         Validate::isInteger($maxResults, 'maxResults');
         $this->_maxResults = $maxResults;
@@ -136,7 +136,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeMetadata($includeMetadata)
+    public function setIncludeMetadata($includeMetadata): void
     {
         Validate::isBoolean($includeMetadata);
         $this->_includeMetadata = $includeMetadata;
@@ -159,7 +159,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeSnapshots($includeSnapshots)
+    public function setIncludeSnapshots($includeSnapshots): void
     {
         Validate::isBoolean($includeSnapshots);
         $this->_includeSnapshots = $includeSnapshots;
@@ -182,7 +182,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeUncommittedBlobs($includeUncommittedBlobs)
+    public function setIncludeUncommittedBlobs($includeUncommittedBlobs): void
     {
         Validate::isBoolean($includeUncommittedBlobs);
         $this->_includeUncommittedBlobs = $includeUncommittedBlobs;
@@ -205,7 +205,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeCopy($includeCopy)
+    public function setIncludeCopy($includeCopy): void
     {
         Validate::isBoolean($includeCopy);
         $this->_includeCopy = $includeCopy;
@@ -228,7 +228,7 @@ class ListBlobsOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeDeleted($includeDeleted)
+    public function setIncludeDeleted($includeDeleted): void
     {
         Validate::isBoolean($includeDeleted);
         $this->_includeDeleted = $includeDeleted;

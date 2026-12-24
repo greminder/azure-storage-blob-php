@@ -58,7 +58,7 @@ class BlobServiceOptions extends ServiceOptions
      *
      * @return void
      */
-    public function setLeaseId($leaseId)
+    public function setLeaseId($leaseId): void
     {
         $this->_leaseId = $leaseId;
     }
@@ -80,10 +80,10 @@ class BlobServiceOptions extends ServiceOptions
      *
      * @return void
      */
-    public function setAccessConditions($accessConditions)
+    public function setAccessConditions($accessConditions): void
     {
-        if (!is_null($accessConditions) &&
-            is_array($accessConditions)) {
+        if (!is_null($accessConditions)
+            && is_array($accessConditions)) {
             $this->_accessConditions = $accessConditions;
         } else {
             $this->_accessConditions = [$accessConditions];

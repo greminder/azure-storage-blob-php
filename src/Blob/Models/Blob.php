@@ -58,7 +58,7 @@ class Blob
      *
      * @return void
      */
-    public function setName($name)
+    public function setName($name): void
     {
         $this->_name = $name;
     }
@@ -80,7 +80,7 @@ class Blob
      *
      * @return void
      */
-    public function setSnapshot($snapshot)
+    public function setSnapshot($snapshot): void
     {
         $this->_snapshot = $snapshot;
     }
@@ -102,7 +102,7 @@ class Blob
      *
      * @return void
      */
-    public function setUrl($url)
+    public function setUrl($url): void
     {
         $this->_url = $url;
     }
@@ -124,7 +124,7 @@ class Blob
      *
      * @return void
      */
-    public function setMetadata(array $metadata = null)
+    public function setMetadata(?array $metadata = null): void
     {
         $this->_metadata = $metadata;
     }
@@ -146,7 +146,7 @@ class Blob
      *
      * @return void
      */
-    public function setProperties($properties)
+    public function setProperties($properties): void
     {
         $this->_properties = $properties;
     }

@@ -61,7 +61,7 @@ class GetBlobResult
         $result = new GetBlobResult();
         $result->setContentStream($body->detach());
         $result->setProperties(BlobProperties::createFromHttpHeaders($headers));
-        $result->setMetadata(is_null($metadata) ? array() : $metadata);
+        $result->setMetadata(is_null($metadata) ? [] : $metadata);
 
         return $result;
     }
@@ -83,7 +83,7 @@ class GetBlobResult
      *
      * @return void
      */
-    protected function setMetadata(array $metadata)
+    protected function setMetadata(array $metadata): void
     {
         $this->metadata = $metadata;
     }
@@ -105,7 +105,7 @@ class GetBlobResult
      *
      * @return void
      */
-    protected function setProperties(BlobProperties $properties)
+    protected function setProperties(BlobProperties $properties): void
     {
         $this->properties = $properties;
     }
@@ -127,7 +127,7 @@ class GetBlobResult
      *
      * @return void
      */
-    protected function setContentStream($contentStream)
+    protected function setContentStream($contentStream): void
     {
         $this->contentStream = $contentStream;
     }

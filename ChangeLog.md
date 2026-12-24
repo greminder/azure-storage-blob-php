@@ -1,3 +1,7 @@
+2026.12 - version 1.6.0
+* Migrated to PHP 8.5
+* Upgraded dependency for `azure-storage-common` to version 1.6.0.
+
 2022.08 - version 1.5.4
 * Check `$copyProgress` is not null before using it in `strpos`.
 

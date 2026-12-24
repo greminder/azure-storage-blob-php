@@ -285,7 +285,7 @@ class AccessCondition
      *
      * @return void
      */
-    public function setHeader($headerType)
+    public function setHeader($headerType): void
     {
         $valid = AccessCondition::isValid($headerType);
         Validate::isTrue($valid, Resources::INVALID_HT_MSG);
@@ -310,7 +310,7 @@ class AccessCondition
      *
      * @return void
      */
-    public function setValue($value)
+    public function setValue($value): void
     {
         $this->_value = $value;
     }

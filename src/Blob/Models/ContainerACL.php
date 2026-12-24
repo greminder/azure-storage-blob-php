@@ -62,7 +62,7 @@ class ContainerACL extends ACLBase
      *
      * @return ContainerACL
      */
-    public static function create($publicAccess, array $parsed = null)
+    public static function create($publicAccess, ?array $parsed = null)
     {
         Validate::isTrue(
             PublicAccessType::isValid($publicAccess),
@@ -92,7 +92,7 @@ class ContainerACL extends ACLBase
      *
      * @return void
      */
-    public function setPublicAccess($publicAccess)
+    public function setPublicAccess($publicAccess): void
     {
         Validate::isTrue(
             PublicAccessType::isValid($publicAccess),
@@ -143,11 +143,11 @@ class ContainerACL extends ACLBase
      *
      * @return void
      */
-    protected static function validateResourceType($resourceType)
+    protected static function validateResourceType($resourceType): void
     {
         Validate::isTrue(
-            $resourceType == Resources::RESOURCE_TYPE_BLOB ||
-            $resourceType == Resources::RESOURCE_TYPE_CONTAINER,
+            $resourceType == Resources::RESOURCE_TYPE_BLOB
+            || $resourceType == Resources::RESOURCE_TYPE_CONTAINER,
             Resources::INVALID_RESOURCE_TYPE
         );
     }

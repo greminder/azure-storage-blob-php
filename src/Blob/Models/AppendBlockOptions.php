@@ -57,7 +57,7 @@ class AppendBlockOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentMD5($contentMD5)
+    public function setContentMD5($contentMD5): void
     {
         $this->contentMD5 = $contentMD5;
     }
@@ -79,7 +79,7 @@ class AppendBlockOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMaxBlobSize($maxBlobSize)
+    public function setMaxBlobSize($maxBlobSize): void
     {
         $this->maxBlobSize = $maxBlobSize;
     }
@@ -101,7 +101,7 @@ class AppendBlockOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setAppendPosition($appendPosition)
+    public function setAppendPosition($appendPosition): void
     {
         $this->appendPosition = $appendPosition;
     }

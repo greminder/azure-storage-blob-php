@@ -80,8 +80,8 @@ class ListContainersResult
             Resources::QP_MARKER
         ));
 
-        $nextMarker =
-            Utilities::tryGetValue($parsedResponse, Resources::QP_NEXT_MARKER);
+        $nextMarker
+            = Utilities::tryGetValue($parsedResponse, Resources::QP_NEXT_MARKER);
 
         if ($nextMarker != null) {
             $result->setContinuationToken(
@@ -96,8 +96,8 @@ class ListContainersResult
             $parsedResponse,
             Resources::QP_MAX_RESULTS
         ));
-        $containers   = array();
-        $rawContainer = array();
+        $containers   = [];
+        $rawContainer = [];
 
         if (!empty($parsedResponse['Containers'])) {
             $containersArray = $parsedResponse['Containers']['Container'];
@@ -109,7 +109,7 @@ class ListContainersResult
             $container->setName($value['Name']);
             $container->setUrl($serviceEndpoint . $value['Name']);
             $container->setMetadata(
-                Utilities::tryGetValue($value, Resources::QP_METADATA, array())
+                Utilities::tryGetValue($value, Resources::QP_METADATA, [])
             );
             $properties = new ContainerProperties();
             $date       = $value['Properties']['Last-Modified'];
@@ -143,9 +143,9 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setContainers(array $containers)
+    protected function setContainers(array $containers): void
     {
-        $this->containers = array();
+        $this->containers = [];
         foreach ($containers as $container) {
             $this->containers[] = clone $container;
         }
@@ -178,7 +178,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setPrefix($prefix)
+    protected function setPrefix($prefix): void
     {
         $this->prefix = $prefix;
     }
@@ -200,7 +200,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setMarker($marker)
+    protected function setMarker($marker): void
     {
         $this->marker = $marker;
     }
@@ -222,7 +222,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setMaxResults($maxResults)
+    protected function setMaxResults($maxResults): void
     {
         $this->maxResults = $maxResults;
     }
@@ -244,7 +244,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setAccountName($accountName)
+    protected function setAccountName($accountName): void
     {
         $this->accountName = $accountName;
     }

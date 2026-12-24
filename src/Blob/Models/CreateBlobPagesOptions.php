@@ -55,7 +55,7 @@ class CreateBlobPagesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentMD5($contentMD5)
+    public function setContentMD5($contentMD5): void
     {
         $this->_contentMD5 = $contentMD5;
     }

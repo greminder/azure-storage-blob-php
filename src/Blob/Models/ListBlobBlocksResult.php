@@ -57,10 +57,10 @@ class ListBlobBlocksResult
      */
     private static function getEntries(array $parsed, $type)
     {
-        $entries = array();
+        $entries = [];
 
         if (is_array($parsed)) {
-            $rawEntries = array();
+            $rawEntries = [];
 
             if (array_key_exists($type, $parsed)
                 &&     is_array($parsed[$type])
@@ -133,7 +133,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified)
+    protected function setLastModified(\DateTime $lastModified): void
     {
         Validate::isDate($lastModified);
         $this->lastModified = $lastModified;
@@ -156,7 +156,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setETag($etag)
+    protected function setETag($etag): void
     {
         $this->etag = $etag;
     }
@@ -178,7 +178,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setContentType($contentType)
+    protected function setContentType($contentType): void
     {
         $this->contentType = $contentType;
     }
@@ -200,7 +200,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setContentLength($contentLength)
+    protected function setContentLength($contentLength): void
     {
         Validate::isInteger($contentLength, 'contentLength');
         $this->contentLength = $contentLength;
@@ -223,7 +223,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setUncommittedBlocks(array $uncommittedBlocks)
+    protected function setUncommittedBlocks(array $uncommittedBlocks): void
     {
         $this->uncommittedBlocks = $uncommittedBlocks;
     }
@@ -245,7 +245,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setCommittedBlocks(array $committedBlocks)
+    protected function setCommittedBlocks(array $committedBlocks): void
     {
         $this->committedBlocks = $committedBlocks;
     }

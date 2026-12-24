@@ -65,7 +65,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentType($contentType)
+    public function setContentType($contentType): void
     {
         $this->_contentType = $contentType;
     }
@@ -87,7 +87,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentEncoding($contentEncoding)
+    public function setContentEncoding($contentEncoding): void
     {
         $this->_contentEncoding = $contentEncoding;
     }
@@ -109,7 +109,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentLanguage($contentLanguage)
+    public function setContentLanguage($contentLanguage): void
     {
         $this->_contentLanguage = $contentLanguage;
     }
@@ -131,7 +131,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentMD5($contentMD5)
+    public function setContentMD5($contentMD5): void
     {
         $this->_contentMD5 = $contentMD5;
     }
@@ -153,7 +153,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setCacheControl($cacheControl)
+    public function setCacheControl($cacheControl): void
     {
         $this->_cacheControl = $cacheControl;
     }
@@ -175,7 +175,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentDisposition($contentDisposition)
+    public function setContentDisposition($contentDisposition): void
     {
         $this->_contentDisposition = $contentDisposition;
     }
@@ -197,7 +197,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMetadata(array $metadata)
+    public function setMetadata(array $metadata): void
     {
         $this->_metadata = $metadata;
     }
@@ -219,7 +219,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSequenceNumber($sequenceNumber)
+    public function setSequenceNumber($sequenceNumber): void
     {
         Validate::isInteger($sequenceNumber, 'sequenceNumber');
         $this->_sequenceNumber = $sequenceNumber;
@@ -240,7 +240,7 @@ class CreateBlobOptions extends BlobServiceOptions
      *
      * @param int $numberOfConcurrency the number of concurrent requests.
      */
-    public function setNumberOfConcurrency($numberOfConcurrency)
+    public function setNumberOfConcurrency($numberOfConcurrency): void
     {
         $this->_numberOfConcurrency = $numberOfConcurrency;
     }

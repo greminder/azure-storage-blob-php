@@ -58,7 +58,7 @@ class Block
      *
      * @return void
      */
-    public function setBlockId($blockId)
+    public function setBlockId($blockId): void
     {
         $this->_blockId = $blockId;
     }
@@ -80,7 +80,7 @@ class Block
      *
      * @return void
      */
-    public function setType($type)
+    public function setType($type): void
     {
         $this->_type = $type;
     }

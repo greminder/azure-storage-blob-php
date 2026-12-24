@@ -60,7 +60,7 @@ class GetBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSnapshot($snapshot)
+    public function setSnapshot($snapshot): void
     {
         $this->snapshot = $snapshot;
     }
@@ -82,7 +82,7 @@ class GetBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setRange(Range $range)
+    public function setRange(Range $range): void
     {
         $this->range = $range;
     }
@@ -104,7 +104,7 @@ class GetBlobOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setRangeGetContentMD5($rangeGetContentMD5)
+    public function setRangeGetContentMD5($rangeGetContentMD5): void
     {
         Validate::isBoolean($rangeGetContentMD5);
         $this->rangeGetContentMD5 = $rangeGetContentMD5;

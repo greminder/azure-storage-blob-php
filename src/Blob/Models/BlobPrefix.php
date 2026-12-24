@@ -55,7 +55,7 @@ class BlobPrefix
      *
      * @return void
      */
-    public function setName($name)
+    public function setName($name): void
     {
         $this->_name = $name;
     }

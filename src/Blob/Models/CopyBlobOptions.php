@@ -55,7 +55,7 @@ class CopyBlobOptions extends CopyBlobFromURLOptions
      *
      * @return void
      */
-    public function setSourceSnapshot($sourceSnapshot)
+    public function setSourceSnapshot($sourceSnapshot): void
     {
         $this->sourceSnapshot = $sourceSnapshot;
     }
