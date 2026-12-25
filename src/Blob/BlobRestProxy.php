@@ -298,7 +298,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
      *
      * @return void
      */
-    public function setSingleBlobUploadThresholdInBytes($val): void
+    public function setSingleBlobUploadThresholdInBytes($val)
     {
         if ($val > Resources::MB_IN_BYTES_256) {
             // What should the proper action here be?
@@ -320,7 +320,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
      *
      * @return void
      */
-    public function setBlockSize($val): void
+    public function setBlockSize($val)
     {
         if ($val > Resources::MB_IN_BYTES_100) {
             // What should the proper action here be?
@@ -917,7 +917,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
     public function createContainer(
         $container,
         ?Models\CreateContainerOptions $options = null
-    ): void {
+    ) {
         $this->createContainerAsync($container, $options)->wait();
     }
 
@@ -982,7 +982,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
     public function deleteContainer(
         $container,
         ?Models\BlobServiceOptions $options = null
-    ): void {
+    ) {
         $this->deleteContainerAsync($container, $options)->wait();
     }
 
@@ -1228,7 +1228,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
         $container,
         Models\ContainerACL $acl,
         ?Models\BlobServiceOptions $options = null
-    ): void {
+    ) {
         $this->setContainerAclAsync($container, $acl, $options)->wait();
     }
 
@@ -1322,7 +1322,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
         $container,
         array $metadata,
         ?Models\BlobServiceOptions $options = null
-    ): void {
+    ) {
         $this->setContainerMetadataAsync($container, $metadata, $options)->wait();
     }
 
@@ -1406,7 +1406,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
         $container,
         $blob,
         ?Models\SetBlobTierOptions $options = null
-    ): void {
+    ) {
         $this->setBlobTierAsync($container, $blob, $options)->wait();
     }
 
@@ -3789,7 +3789,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
         $container,
         $blob,
         ?Models\UndeleteBlobOptions $options = null
-    ): void {
+    ) {
         $this->undeleteBlobAsync($container, $blob, $options)->wait();
     }
 
@@ -3871,7 +3871,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
         $container,
         $blob,
         ?Models\DeleteBlobOptions $options = null
-    ): void {
+    ) {
         $this->deleteBlobAsync($container, $blob, $options)->wait();
     }
 
@@ -4570,7 +4570,7 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
         $blob,
         $leaseId,
         ?Models\BlobServiceOptions $options = null
-    ): void {
+    ) {
         $this->releaseLeaseAsync($container, $blob, $leaseId, $options)->wait();
     }
 
@@ -4736,7 +4736,6 @@ class BlobRestProxy extends ServiceRestProxy implements IBlob
                                 break;
                             default:
                                 throw new \Exception(Resources::INVALID_ACH_MSG);
-                                break;
                         }
                     }
                     $value = $accessCondition->getValue();

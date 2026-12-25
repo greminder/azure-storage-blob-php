@@ -61,7 +61,7 @@ class ListPageBlobRangesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSnapshot($snapshot): void
+    public function setSnapshot($snapshot)
     {
         $this->snapshot = $snapshot;
     }
@@ -83,7 +83,7 @@ class ListPageBlobRangesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setRange(Range $range): void
+    public function setRange(Range $range)
     {
         $this->range = $range;
     }

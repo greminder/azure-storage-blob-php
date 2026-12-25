@@ -231,7 +231,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setLastModified(\DateTime $lastModified): void
+    public function setLastModified(\DateTime $lastModified)
     {
         Validate::isDate($lastModified);
         $this->lastModified = $lastModified;
@@ -254,7 +254,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setCreationTime(\DateTime $creationTime): void
+    public function setCreationTime(\DateTime $creationTime)
     {
         Validate::isDate($creationTime);
         $this->creationTime = $creationTime;
@@ -277,7 +277,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setETag($etag): void
+    public function setETag($etag)
     {
         $this->etag = $etag;
     }
@@ -299,7 +299,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setContentType($contentType): void
+    public function setContentType($contentType)
     {
         $this->contentType = $contentType;
     }
@@ -321,7 +321,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setContentRange($contentRange): void
+    public function setContentRange($contentRange)
     {
         $this->contentRange = $contentRange;
     }
@@ -343,7 +343,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setContentLength($contentLength): void
+    public function setContentLength($contentLength)
     {
         Validate::isInteger($contentLength, 'contentLength');
         $this->contentLength = $contentLength;
@@ -366,7 +366,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setContentEncoding($contentEncoding): void
+    public function setContentEncoding($contentEncoding)
     {
         $this->contentEncoding = $contentEncoding;
     }
@@ -388,7 +388,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setAccessTier($accessTier): void
+    public function setAccessTier($accessTier)
     {
         $this->accessTier = $accessTier;
     }
@@ -410,7 +410,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setArchiveStatus($archiveStatus): void
+    public function setArchiveStatus($archiveStatus)
     {
         $this->archiveStatus = $archiveStatus;
     }
@@ -432,7 +432,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setDeletedTime(\DateTime $deletedTime): void
+    public function setDeletedTime(\DateTime $deletedTime)
     {
         $this->deletedTime = $deletedTime;
     }
@@ -454,7 +454,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setRemainingRetentionDays($remainingRetentionDays): void
+    public function setRemainingRetentionDays($remainingRetentionDays)
     {
         $this->remainingRetentionDays = $remainingRetentionDays;
     }
@@ -477,7 +477,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setAccessTierInferred($accessTierInferred): void
+    public function setAccessTierInferred($accessTierInferred)
     {
         Validate::isBoolean($accessTierInferred);
         $this->accessTierInferred = $accessTierInferred;
@@ -500,7 +500,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setAccessTierChangeTime(\DateTime $accessTierChangeTime): void
+    public function setAccessTierChangeTime(\DateTime $accessTierChangeTime)
     {
         Validate::isDate($accessTierChangeTime);
         $this->accessTierChangeTime = $accessTierChangeTime;
@@ -523,7 +523,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setContentLanguage($contentLanguage): void
+    public function setContentLanguage($contentLanguage)
     {
         $this->contentLanguage = $contentLanguage;
     }
@@ -545,7 +545,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setContentMD5($contentMD5): void
+    public function setContentMD5($contentMD5)
     {
         $this->contentMD5 = $contentMD5;
     }
@@ -567,7 +567,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setRangeContentMD5($rangeContentMD5): void
+    public function setRangeContentMD5($rangeContentMD5)
     {
         $this->rangeContentMD5 = $rangeContentMD5;
     }
@@ -589,7 +589,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setCacheControl($cacheControl): void
+    public function setCacheControl($cacheControl)
     {
         $this->cacheControl = $cacheControl;
     }
@@ -611,7 +611,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setContentDisposition($contentDisposition): void
+    public function setContentDisposition($contentDisposition)
     {
         $this->contentDisposition = $contentDisposition;
     }
@@ -633,7 +633,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setBlobType($blobType): void
+    public function setBlobType($blobType)
     {
         $this->blobType = $blobType;
     }
@@ -655,7 +655,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setLeaseStatus($leaseStatus): void
+    public function setLeaseStatus($leaseStatus)
     {
         $this->leaseStatus = $leaseStatus;
     }
@@ -677,7 +677,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setLeaseState($leaseState): void
+    public function setLeaseState($leaseState)
     {
         $this->leaseState = $leaseState;
     }
@@ -699,7 +699,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setLeaseDuration($leaseDuration): void
+    public function setLeaseDuration($leaseDuration)
     {
         $this->leaseDuration = $leaseDuration;
     }
@@ -721,7 +721,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setSequenceNumber($sequenceNumber): void
+    public function setSequenceNumber($sequenceNumber)
     {
         Validate::isInteger($sequenceNumber, 'sequenceNumber');
         $this->sequenceNumber = $sequenceNumber;
@@ -744,7 +744,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setServerEncrypted($serverEncrypted): void
+    public function setServerEncrypted($serverEncrypted)
     {
         $this->serverEncrypted = $serverEncrypted;
     }
@@ -766,7 +766,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setCommittedBlockCount($committedBlockCount): void
+    public function setCommittedBlockCount($committedBlockCount)
     {
         $this->committedBlockCount = $committedBlockCount;
     }
@@ -788,7 +788,7 @@ class BlobProperties
      *
      * @return void
      */
-    public function setCopyState($copyState): void
+    public function setCopyState($copyState)
     {
         $this->copyState = $copyState;
     }
@@ -808,7 +808,7 @@ class BlobProperties
      *
      * @param string $copyDestinationSnapshot last successful incremental copy snapshot.
      */
-    public function setCopyDestinationSnapshot($copyDestinationSnapshot): void
+    public function setCopyDestinationSnapshot($copyDestinationSnapshot)
     {
         $this->copyDestinationSnapshot = $copyDestinationSnapshot;
     }
@@ -828,12 +828,12 @@ class BlobProperties
      *
      * @param boolean $incrementalCopy whether blob is an incremental copy blob.
      */
-    public function setIncrementalCopy($incrementalCopy): void
+    public function setIncrementalCopy($incrementalCopy)
     {
         $this->incrementalCopy = $incrementalCopy;
     }
 
-    private function setCommonBlobProperties(array $clean): void
+    private function setCommonBlobProperties(array $clean)
     {
         $date = Utilities::tryGetValue($clean, Resources::LAST_MODIFIED);
         if (!is_null($date)) {

@@ -129,7 +129,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setEtag($etag): void
+    protected function setEtag($etag)
     {
         $this->etag = $etag;
     }
@@ -151,7 +151,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setLastModified($lastModified): void
+    protected function setLastModified($lastModified)
     {
         $this->lastModified = $lastModified;
     }
@@ -173,7 +173,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setContentMD5($contentMD5): void
+    protected function setContentMD5($contentMD5)
     {
         $this->contentMD5 = $contentMD5;
     }
@@ -195,7 +195,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setAppendOffset($appendOffset): void
+    protected function setAppendOffset($appendOffset)
     {
         $this->appendOffset = $appendOffset;
     }
@@ -217,7 +217,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    protected function setCommittedBlockCount($committedBlockCount): void
+    protected function setCommittedBlockCount($committedBlockCount)
     {
         $this->committedBlockCount = $committedBlockCount;
     }
@@ -239,7 +239,7 @@ class AppendBlockResult
      *
      * @return void
      */
-    public function setRequestServerEncrypted($requestServerEncrypted): void
+    public function setRequestServerEncrypted($requestServerEncrypted)
     {
         $this->requestServerEncrypted = $requestServerEncrypted;
     }

@@ -103,7 +103,7 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified): void
+    protected function setLastModified(\DateTime $lastModified)
     {
         Validate::isDate($lastModified);
         $this->_lastModified = $lastModified;
@@ -126,7 +126,7 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         Validate::canCastAsString($etag, 'etag');
         $this->_etag = $etag;
@@ -149,7 +149,7 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setContentLength($contentLength): void
+    protected function setContentLength($contentLength)
     {
         Validate::isInteger($contentLength, 'contentLength');
         $this->_contentLength = $contentLength;
@@ -172,7 +172,7 @@ class ListPageBlobRangesResult
      *
      * @return void
      */
-    protected function setRanges(array $pageRanges): void
+    protected function setRanges(array $pageRanges)
     {
         $this->_pageRanges = [];
         foreach ($pageRanges as $pageRange) {

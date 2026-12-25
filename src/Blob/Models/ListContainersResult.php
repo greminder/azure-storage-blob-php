@@ -143,7 +143,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setContainers(array $containers): void
+    protected function setContainers(array $containers)
     {
         $this->containers = [];
         foreach ($containers as $container) {
@@ -178,7 +178,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setPrefix($prefix): void
+    protected function setPrefix($prefix)
     {
         $this->prefix = $prefix;
     }
@@ -200,7 +200,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setMarker($marker): void
+    protected function setMarker($marker)
     {
         $this->marker = $marker;
     }
@@ -222,7 +222,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setMaxResults($maxResults): void
+    protected function setMaxResults($maxResults)
     {
         $this->maxResults = $maxResults;
     }
@@ -244,7 +244,7 @@ class ListContainersResult
      *
      * @return void
      */
-    protected function setAccountName($accountName): void
+    protected function setAccountName($accountName)
     {
         $this->accountName = $accountName;
     }

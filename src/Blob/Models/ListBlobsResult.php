@@ -168,7 +168,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setBlobs(array $blobs): void
+    protected function setBlobs(array $blobs)
     {
         $this->blobs = [];
         foreach ($blobs as $blob) {
@@ -193,7 +193,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setBlobPrefixes(array $blobPrefixes): void
+    protected function setBlobPrefixes(array $blobPrefixes)
     {
         $this->blobPrefixes = [];
         foreach ($blobPrefixes as $blob) {
@@ -218,7 +218,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setPrefix($prefix): void
+    protected function setPrefix($prefix)
     {
         $this->prefix = $prefix;
     }
@@ -240,7 +240,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setDelimiter($delimiter): void
+    protected function setDelimiter($delimiter)
     {
         $this->delimiter = $delimiter;
     }
@@ -262,7 +262,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setMarker($marker): void
+    protected function setMarker($marker)
     {
         $this->marker = $marker;
     }
@@ -284,7 +284,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setMaxResults($maxResults): void
+    protected function setMaxResults($maxResults)
     {
         $this->maxResults = $maxResults;
     }
@@ -306,7 +306,7 @@ class ListBlobsResult
      *
      * @return void
      */
-    protected function setContainerName($containerName): void
+    protected function setContainerName($containerName)
     {
         $this->containerName = $containerName;
     }

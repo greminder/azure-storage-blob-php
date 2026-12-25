@@ -69,7 +69,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSequenceNumber($sequenceNumber): void
+    public function setSequenceNumber($sequenceNumber)
     {
         $this->_blobProperties->setSequenceNumber($sequenceNumber);
     }
@@ -91,7 +91,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSequenceNumberAction($sequenceNumberAction): void
+    public function setSequenceNumberAction($sequenceNumberAction)
     {
         $this->_sequenceNumberAction = $sequenceNumberAction;
     }
@@ -113,7 +113,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentLength($contentLength): void
+    public function setContentLength($contentLength)
     {
         $this->_blobProperties->setContentLength($contentLength);
     }
@@ -135,7 +135,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentType($contentType): void
+    public function setContentType($contentType)
     {
         $this->_blobProperties->setContentType($contentType);
     }
@@ -157,7 +157,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentEncoding($contentEncoding): void
+    public function setContentEncoding($contentEncoding)
     {
         $this->_blobProperties->setContentEncoding($contentEncoding);
     }
@@ -179,7 +179,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentLanguage($contentLanguage): void
+    public function setContentLanguage($contentLanguage)
     {
         $this->_blobProperties->setContentLanguage($contentLanguage);
     }
@@ -187,7 +187,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
     /**
      * Gets ContentMD5.
      *
-     * @return void
+     * @return string
      */
     public function getContentMD5()
     {
@@ -201,7 +201,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentMD5($contentMD5): void
+    public function setContentMD5($contentMD5)
     {
         $this->_blobProperties->setContentMD5($contentMD5);
     }
@@ -223,7 +223,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setCacheControl($cacheControl): void
+    public function setCacheControl($cacheControl)
     {
         $this->_blobProperties->setCacheControl($cacheControl);
     }
@@ -245,7 +245,7 @@ class SetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentDisposition($contentDisposition): void
+    public function setContentDisposition($contentDisposition)
     {
         $this->_blobProperties->setContentDisposition($contentDisposition);
     }

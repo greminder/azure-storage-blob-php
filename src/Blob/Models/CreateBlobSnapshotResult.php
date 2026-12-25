@@ -88,7 +88,7 @@ class CreateBlobSnapshotResult
      *
      * @return void
      */
-    protected function setSnapshot($snapshot): void
+    protected function setSnapshot($snapshot)
     {
         $this->_snapshot = $snapshot;
     }
@@ -110,7 +110,7 @@ class CreateBlobSnapshotResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         $this->_etag = $etag;
     }
@@ -132,7 +132,7 @@ class CreateBlobSnapshotResult
      *
      * @return void
      */
-    protected function setLastModified($lastModified): void
+    protected function setLastModified($lastModified)
     {
         $this->_lastModified = $lastModified;
     }

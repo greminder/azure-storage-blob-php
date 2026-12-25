@@ -86,7 +86,7 @@ class GetContainerACLResult
      *
      * @return void
      */
-    protected function setContainerAcl(ContainerACL $containerACL): void
+    protected function setContainerAcl(ContainerACL $containerACL)
     {
         $this->containerACL = $containerACL;
     }
@@ -108,7 +108,7 @@ class GetContainerACLResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified): void
+    protected function setLastModified(\DateTime $lastModified)
     {
         $this->lastModified = $lastModified;
     }
@@ -130,7 +130,7 @@ class GetContainerACLResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         $this->etag = $etag;
     }

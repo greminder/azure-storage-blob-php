@@ -143,7 +143,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setCopyId($copyId): void
+    protected function setCopyId($copyId)
     {
         $this->_copyId = $copyId;
     }
@@ -167,7 +167,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setCompletionTime($completionTime): void
+    protected function setCompletionTime($completionTime)
     {
         $this->_completionTime = $completionTime;
     }
@@ -191,7 +191,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setStatus($status): void
+    protected function setStatus($status)
     {
         $this->_status = $status;
     }
@@ -215,7 +215,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setStatusDescription($statusDescription): void
+    protected function setStatusDescription($statusDescription)
     {
         $this->_statusDescription = $statusDescription;
     }
@@ -239,7 +239,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setSource($source): void
+    protected function setSource($source)
     {
         $this->_source = $source;
     }
@@ -263,7 +263,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setBytesCopied($bytesCopied): void
+    protected function setBytesCopied($bytesCopied)
     {
         $this->_bytesCopied = $bytesCopied;
     }
@@ -287,7 +287,7 @@ class CopyState
      *
      * @return void
      */
-    protected function setTotalBytes($totalBytes): void
+    protected function setTotalBytes($totalBytes)
     {
         $this->_totalBytes = $totalBytes;
     }

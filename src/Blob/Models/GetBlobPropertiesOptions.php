@@ -55,7 +55,7 @@ class GetBlobPropertiesOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSnapshot($snapshot): void
+    public function setSnapshot($snapshot)
     {
         $this->_snapshot = $snapshot;
     }

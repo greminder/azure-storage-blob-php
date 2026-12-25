@@ -90,7 +90,7 @@ class SetBlobPropertiesResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified): void
+    protected function setLastModified(\DateTime $lastModified)
     {
         Validate::isDate($lastModified);
         $this->_lastModified = $lastModified;
@@ -113,7 +113,7 @@ class SetBlobPropertiesResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         Validate::canCastAsString($etag, 'etag');
         $this->_etag = $etag;
@@ -136,7 +136,7 @@ class SetBlobPropertiesResult
      *
      * @return void
      */
-    protected function setSequenceNumber($sequenceNumber): void
+    protected function setSequenceNumber($sequenceNumber)
     {
         Validate::isInteger($sequenceNumber, 'sequenceNumber');
         $this->_sequenceNumber = $sequenceNumber;

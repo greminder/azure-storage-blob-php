@@ -98,7 +98,7 @@ class SetBlobMetadataResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified): void
+    protected function setLastModified(\DateTime $lastModified)
     {
         Validate::isDate($lastModified);
         $this->lastModified = $lastModified;
@@ -121,7 +121,7 @@ class SetBlobMetadataResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         Validate::canCastAsString($etag, 'etag');
         $this->etag = $etag;
@@ -144,7 +144,7 @@ class SetBlobMetadataResult
      *
      * @return void
      */
-    public function setRequestServerEncrypted($requestServerEncrypted): void
+    public function setRequestServerEncrypted($requestServerEncrypted)
     {
         $this->requestServerEncrypted = $requestServerEncrypted;
     }

@@ -133,7 +133,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified): void
+    protected function setLastModified(\DateTime $lastModified)
     {
         Validate::isDate($lastModified);
         $this->lastModified = $lastModified;
@@ -156,7 +156,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         $this->etag = $etag;
     }
@@ -178,7 +178,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setContentType($contentType): void
+    protected function setContentType($contentType)
     {
         $this->contentType = $contentType;
     }
@@ -200,7 +200,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setContentLength($contentLength): void
+    protected function setContentLength($contentLength)
     {
         Validate::isInteger($contentLength, 'contentLength');
         $this->contentLength = $contentLength;
@@ -223,7 +223,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setUncommittedBlocks(array $uncommittedBlocks): void
+    protected function setUncommittedBlocks(array $uncommittedBlocks)
     {
         $this->uncommittedBlocks = $uncommittedBlocks;
     }
@@ -245,7 +245,7 @@ class ListBlobBlocksResult
      *
      * @return void
      */
-    protected function setCommittedBlocks(array $committedBlocks): void
+    protected function setCommittedBlocks(array $committedBlocks)
     {
         $this->committedBlocks = $committedBlocks;
     }

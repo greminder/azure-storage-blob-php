@@ -89,7 +89,7 @@ class PutBlockResult
      *
      * @return void
      */
-    protected function setContentMD5($contentMD5): void
+    protected function setContentMD5($contentMD5)
     {
         $this->contentMD5 = $contentMD5;
     }
@@ -111,7 +111,7 @@ class PutBlockResult
      *
      * @return void
      */
-    public function setRequestServerEncrypted($requestServerEncrypted): void
+    public function setRequestServerEncrypted($requestServerEncrypted)
     {
         $this->requestServerEncrypted = $requestServerEncrypted;
     }

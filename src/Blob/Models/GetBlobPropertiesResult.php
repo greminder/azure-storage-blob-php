@@ -59,7 +59,7 @@ class GetBlobPropertiesResult
      *
      * @return void
      */
-    protected function setProperties($properties): void
+    protected function setProperties($properties)
     {
         $this->_properties = $properties;
     }

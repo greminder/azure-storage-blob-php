@@ -68,7 +68,7 @@ class CreateContainerOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setPublicAccess($publicAccess): void
+    public function setPublicAccess($publicAccess)
     {
         Validate::canCastAsString($publicAccess, 'publicAccess');
         $this->_publicAccess = $publicAccess;
@@ -92,7 +92,7 @@ class CreateContainerOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMetadata(array $metadata): void
+    public function setMetadata(array $metadata)
     {
         $this->_metadata = $metadata;
     }
@@ -106,7 +106,7 @@ class CreateContainerOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function addMetadata($key, $value): void
+    public function addMetadata($key, $value)
     {
         $this->_metadata[$key] = $value;
     }

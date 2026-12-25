@@ -109,7 +109,7 @@ class CreateBlobPagesResult
      *
      * @return void
      */
-    protected function setLastModified($lastModified): void
+    protected function setLastModified($lastModified)
     {
         Validate::isDate($lastModified);
         $this->lastModified = $lastModified;
@@ -132,7 +132,7 @@ class CreateBlobPagesResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         Validate::canCastAsString($etag, 'etag');
         $this->etag = $etag;
@@ -155,7 +155,7 @@ class CreateBlobPagesResult
      *
      * @return void
      */
-    protected function setContentMD5($contentMD5): void
+    protected function setContentMD5($contentMD5)
     {
         $this->contentMD5 = $contentMD5;
     }
@@ -177,7 +177,7 @@ class CreateBlobPagesResult
      *
      * @return void
      */
-    public function setRequestServerEncrypted($requestServerEncrypted): void
+    public function setRequestServerEncrypted($requestServerEncrypted)
     {
         $this->requestServerEncrypted = $requestServerEncrypted;
     }
@@ -199,7 +199,7 @@ class CreateBlobPagesResult
      *
      * @return void
      */
-    protected function setSequenceNumber($sequenceNumber): void
+    protected function setSequenceNumber($sequenceNumber)
     {
         Validate::isInteger($sequenceNumber, 'sequenceNumber');
         $this->sequenceNumber = $sequenceNumber;

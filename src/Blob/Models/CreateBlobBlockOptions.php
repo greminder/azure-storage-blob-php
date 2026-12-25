@@ -56,7 +56,7 @@ class CreateBlobBlockOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setContentMD5($contentMD5): void
+    public function setContentMD5($contentMD5)
     {
         $this->_contentMD5 = $contentMD5;
     }
@@ -76,7 +76,7 @@ class CreateBlobBlockOptions extends BlobServiceOptions
      *
      * @param int $numberOfConcurrency the number of concurrent requests.
      */
-    public function setNumberOfConcurrency($numberOfConcurrency): void
+    public function setNumberOfConcurrency($numberOfConcurrency)
     {
         $this->_numberOfConcurrency = $numberOfConcurrency;
     }

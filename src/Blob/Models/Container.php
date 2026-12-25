@@ -58,7 +58,7 @@ class Container
      *
      * @return void
      */
-    public function setName($name): void
+    public function setName($name)
     {
         $this->_name = $name;
     }
@@ -80,7 +80,7 @@ class Container
      *
      * @return void
      */
-    public function setUrl($url): void
+    public function setUrl($url)
     {
         $this->_url = $url;
     }
@@ -102,7 +102,7 @@ class Container
      *
      * @return void
      */
-    public function setMetadata(?array $metadata = null): void
+    public function setMetadata(?array $metadata = null)
     {
         $this->_metadata = $metadata;
     }
@@ -124,7 +124,7 @@ class Container
      *
      * @return void
      */
-    public function setProperties(ContainerProperties $properties): void
+    public function setProperties(ContainerProperties $properties)
     {
         $this->_properties = $properties;
     }

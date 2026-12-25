@@ -64,7 +64,7 @@ class ListContainersOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setPrefix($prefix): void
+    public function setPrefix($prefix)
     {
         Validate::canCastAsString($prefix, 'prefix');
         $this->_prefix = $prefix;
@@ -95,7 +95,7 @@ class ListContainersOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMaxResults($maxResults): void
+    public function setMaxResults($maxResults)
     {
         Validate::canCastAsString($maxResults, 'maxResults');
         $this->_maxResults = $maxResults;
@@ -118,7 +118,7 @@ class ListContainersOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIncludeMetadata($includeMetadata): void
+    public function setIncludeMetadata($includeMetadata)
     {
         Validate::isBoolean($includeMetadata);
         $this->_includeMetadata = $includeMetadata;

@@ -60,7 +60,7 @@ class CopyBlobFromURLOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSourceAccessConditions($sourceAccessConditions): void
+    public function setSourceAccessConditions($sourceAccessConditions)
     {
         if (!is_null($sourceAccessConditions)
             && is_array($sourceAccessConditions)) {
@@ -87,7 +87,7 @@ class CopyBlobFromURLOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setMetadata(array $metadata): void
+    public function setMetadata(array $metadata)
     {
         $this->metadata = $metadata;
     }
@@ -109,7 +109,7 @@ class CopyBlobFromURLOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setSourceLeaseId($sourceLeaseId): void
+    public function setSourceLeaseId($sourceLeaseId)
     {
         $this->sourceLeaseId = $sourceLeaseId;
     }
@@ -131,7 +131,7 @@ class CopyBlobFromURLOptions extends BlobServiceOptions
      *
      * @return void
      */
-    public function setIsIncrementalCopy($isIncrementalCopy): void
+    public function setIsIncrementalCopy($isIncrementalCopy)
     {
         $this->isIncrementalCopy = $isIncrementalCopy;
     }

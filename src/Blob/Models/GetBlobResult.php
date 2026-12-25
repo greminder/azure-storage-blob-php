@@ -83,7 +83,7 @@ class GetBlobResult
      *
      * @return void
      */
-    protected function setMetadata(array $metadata): void
+    protected function setMetadata(array $metadata)
     {
         $this->metadata = $metadata;
     }
@@ -105,7 +105,7 @@ class GetBlobResult
      *
      * @return void
      */
-    protected function setProperties(BlobProperties $properties): void
+    protected function setProperties(BlobProperties $properties)
     {
         $this->properties = $properties;
     }
@@ -127,7 +127,7 @@ class GetBlobResult
      *
      * @return void
      */
-    protected function setContentStream($contentStream): void
+    protected function setContentStream($contentStream)
     {
         $this->contentStream = $contentStream;
     }

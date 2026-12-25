@@ -78,7 +78,7 @@ class LeaseResult
      *
      * @return void
      */
-    protected function setLeaseId($leaseId): void
+    protected function setLeaseId($leaseId)
     {
         $this->leaseId = $leaseId;
     }

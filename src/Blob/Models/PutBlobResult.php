@@ -109,7 +109,7 @@ class PutBlobResult
      *
      * @return void
      */
-    protected function setETag($etag): void
+    protected function setETag($etag)
     {
         $this->etag = $etag;
     }
@@ -131,7 +131,7 @@ class PutBlobResult
      *
      * @return void
      */
-    protected function setLastModified(\DateTime $lastModified): void
+    protected function setLastModified(\DateTime $lastModified)
     {
         $this->lastModified = $lastModified;
     }
@@ -153,7 +153,7 @@ class PutBlobResult
      *
      * @return void
      */
-    protected function setContentMD5($contentMD5): void
+    protected function setContentMD5($contentMD5)
     {
         $this->contentMD5 = $contentMD5;
     }
@@ -175,7 +175,7 @@ class PutBlobResult
      *
      * @return void
      */
-    public function setRequestServerEncrypted($requestServerEncrypted): void
+    public function setRequestServerEncrypted($requestServerEncrypted)
     {
         $this->requestServerEncrypted = $requestServerEncrypted;
     }

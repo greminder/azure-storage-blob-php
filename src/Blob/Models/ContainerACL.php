@@ -92,7 +92,7 @@ class ContainerACL extends ACLBase
      *
      * @return void
      */
-    public function setPublicAccess($publicAccess): void
+    public function setPublicAccess($publicAccess)
     {
         Validate::isTrue(
             PublicAccessType::isValid($publicAccess),
@@ -143,7 +143,7 @@ class ContainerACL extends ACLBase
      *
      * @return void
      */
-    protected static function validateResourceType($resourceType): void
+    protected static function validateResourceType($resourceType)
     {
         Validate::isTrue(
             $resourceType == Resources::RESOURCE_TYPE_BLOB

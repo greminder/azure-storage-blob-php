@@ -24,7 +24,12 @@
 
 namespace MicrosoftAzure\Storage\Blob\Internal;
 
+use GuzzleHttp\Promise\PromiseInterface;
 use MicrosoftAzure\Storage\Blob\Models as BlobModels;
+use MicrosoftAzure\Storage\Blob\Models\AcquireLeaseResult;
+use MicrosoftAzure\Storage\Blob\Models\BlobServiceOptions;
+use MicrosoftAzure\Storage\Common\Models\GetServicePropertiesResult;
+use MicrosoftAzure\Storage\Common\Models\GetServiceStatsResult;
 use MicrosoftAzure\Storage\Common\Models\ServiceOptions;
 use MicrosoftAzure\Storage\Common\Models\ServiceProperties;
 use MicrosoftAzure\Storage\Common\Models\Range;
@@ -79,10 +84,10 @@ interface IBlob
     public function setServiceProperties(
         ServiceProperties $serviceProperties,
         ?ServiceOptions    $options = null
-    ): void;
+    );
 
     /**
-     * Retieves statistics related to replication for the service. The operation
+     * Retrieves statistics related to replication for the service. The operation
      * will only be sent to secondary location endpoint.
      *
      * @param  ServiceOptions|null $options The options this operation sends with.
@@ -159,7 +164,7 @@ interface IBlob
     public function createContainer(
         $container,
         ?BlobModels\CreateContainerOptions $options = null
-    ): void;
+    );
 
     /**
      * Creates a new container in the given storage account.
@@ -189,7 +194,7 @@ interface IBlob
     public function deleteContainer(
         $container,
         ?BlobModels\BlobServiceOptions $options = null
-    ): void;
+    );
 
     /**
      * Create a promise for deleting a container.
@@ -312,7 +317,7 @@ interface IBlob
         $container,
         BlobModels\ContainerACL $acl,
         ?BlobModels\BlobServiceOptions $options = null
-    ): void;
+    );
 
     /**
      * Creates promise to set the ACL and any container-level access policies
@@ -347,7 +352,7 @@ interface IBlob
         $container,
         array $metadata,
         ?BlobModels\BlobServiceOptions $options = null
-    ): void;
+    );
 
     /**
      * Sets metadata headers on the container.
@@ -684,7 +689,7 @@ interface IBlob
         $blockId,
         $content,
         ?BlobModels\CreateBlobBlockOptions $options = null
-    ): void;
+    );
 
     /**
      * Creates a new block to be committed as part of a block blob.
@@ -1036,7 +1041,7 @@ interface IBlob
         $container,
         $blob,
         ?BlobModels\SetBlobTierOptions $options = null
-    ): void;
+    );
 
     /**
      * Sets blob tier on the blob.
@@ -1184,7 +1189,7 @@ interface IBlob
         $container,
         $blob,
         ?BlobModels\UndeleteBlobOptions $options = null
-    ): void;
+    );
 
     /**
      * Undeletes a blob.
@@ -1258,7 +1263,7 @@ interface IBlob
         $container,
         $blob,
         ?BlobModels\DeleteBlobOptions $options = null
-    ): void;
+    );
 
     /**
      * Creates promise to delete a blob or blob snapshot.
@@ -1435,7 +1440,7 @@ interface IBlob
         $blob,
         $copyId,
         ?BlobModels\BlobServiceOptions $options = null
-    ): void;
+    );
 
     /**
      * Creates promise to abort a blob copy operation
@@ -1547,17 +1552,17 @@ interface IBlob
     );
 
     /**
-    * Renews an existing lease
-    *
-    * @param string                        $container name of the container
-    * @param string                        $blob      name of the blob
-    * @param string                        $leaseId   lease id when acquiring
-    * @param BlobModels\BlobServiceOptions $options   optional parameters
-    *
-    * @return BlobModels\AcquireLeaseResult
-    *
-    * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
-    */
+     * Renews an existing lease
+     *
+     * @param string                  $container name of the container
+     * @param string                  $blob      name of the blob
+     * @param string                  $leaseId   lease id when acquiring
+     * @param BlobServiceOptions|null $options   optional parameters
+     *
+     * @return BlobModels\LeaseResult
+     *
+     * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
+     */
     public function renewLease(
         $container,
         $blob,
@@ -1568,12 +1573,12 @@ interface IBlob
     /**
      * Creates promise to renew an existing lease
      *
-     * @param string                        $container name of the container
-     * @param string                        $blob      name of the blob
-     * @param string                        $leaseId   lease id when acquiring
-     * @param BlobModels\BlobServiceOptions $options   optional parameters
+     * @param string                  $container name of the container
+     * @param string                  $blob      name of the blob
+     * @param string                  $leaseId   lease id when acquiring
+     * @param BlobServiceOptions|null $options   optional parameters
      *
-     * @return \GuzzleHttp\Promise\PromiseInterface
+     * @return PromiseInterface
      *
      * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
      */
@@ -1586,35 +1591,35 @@ interface IBlob
 
 
     /**
-    * Frees the lease if it is no longer needed so that another client may
-    * immediately acquire a lease against the blob.
-    *
-    * @param string                        $container name of the container
-    * @param string                        $blob      name of the blob
-    * @param string                        $leaseId   lease id when acquiring
-    * @param BlobModels\BlobServiceOptions $options   optional parameters
-    *
-    * @return void
-    *
-    * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
-    */
+     * Frees the lease if it is no longer needed so that another client may
+     * immediately acquire a lease against the blob.
+     *
+     * @param string                  $container name of the container
+     * @param string                  $blob      name of the blob
+     * @param string                  $leaseId   lease id when acquiring
+     * @param BlobServiceOptions|null $options   optional parameters
+     *
+     * @return void
+     *
+     * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
+     */
     public function releaseLease(
         $container,
         $blob,
         $leaseId,
         ?BlobModels\BlobServiceOptions $options = null
-    ): void;
+    );
 
     /**
      * Creates promise to free the lease if it is no longer needed so that
      * another client may immediately acquire a lease against the blob.
      *
-     * @param string                        $container name of the container
-     * @param string                        $blob      name of the blob
-     * @param string                        $leaseId   lease id when acquiring
-     * @param BlobModels\BlobServiceOptions $options   optional parameters
+     * @param string                  $container name of the container
+     * @param string                  $blob      name of the blob
+     * @param string                  $leaseId   lease id when acquiring
+     * @param BlobServiceOptions|null $options   optional parameters
      *
-     * @return \GuzzleHttp\Promise\PromiseInterface
+     * @return PromiseInterface
      *
      * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
      */
@@ -1626,33 +1631,35 @@ interface IBlob
     );
 
     /**
-    * Ends the lease but ensure that another client cannot acquire a new lease until
-    * the current lease period has expired.
-    *
-    * @param string                        $container name of the container
-    * @param string                        $blob      name of the blob
-    * @param BlobModels\BlobServiceOptions $options   optional parameters
-    *
-    * @return void
-    *
-    * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
-    */
+     * Ends the lease but ensure that another client cannot acquire a new lease until
+     * the current lease period has expired.
+     *
+     * @param string                  $container   name of the container
+     * @param string                  $blob        name of the blob
+     * @param null                    $breakPeriod
+     * @param BlobServiceOptions|null $options     optional parameters
+     *
+     * @return void
+     *
+     * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
+     */
     public function breakLease(
         $container,
         $blob,
         $breakPeriod = null,
         ?BlobModels\BlobServiceOptions $options = null
-    ): void;
+    );
 
     /**
      * Creates promise to end the lease but ensure that another client cannot
      * acquire a new lease until the current lease period has expired.
      *
-     * @param string                        $container name of the container
-     * @param string                        $blob      name of the blob
-     * @param BlobModels\BlobServiceOptions $options   optional parameters
+     * @param string                  $container   name of the container
+     * @param string                  $blob        name of the blob
+     * @param null                    $breakPeriod
+     * @param BlobServiceOptions|null $options     optional parameters
      *
-     * @return \GuzzleHttp\Promise\PromiseInterface
+     * @return PromiseInterface
      *
      * @see http://msdn.microsoft.com/en-us/library/windowsazure/ee691972.aspx
      */

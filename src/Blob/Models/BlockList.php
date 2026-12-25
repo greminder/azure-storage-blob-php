@@ -69,7 +69,7 @@ class BlockList
      *
      * @return void
      */
-    public function addEntry($blockId, $type): void
+    public function addEntry($blockId, $type)
     {
         Validate::canCastAsString($blockId, 'blockId');
         Validate::isTrue(
@@ -90,7 +90,7 @@ class BlockList
      *
      * @return void
      */
-    public function addCommittedEntry($blockId): void
+    public function addCommittedEntry($blockId)
     {
         $this->addEntry($blockId, BlobBlockType::COMMITTED_TYPE);
     }
@@ -102,7 +102,7 @@ class BlockList
      *
      * @return void
      */
-    public function addUncommittedEntry($blockId): void
+    public function addUncommittedEntry($blockId)
     {
         $this->addEntry($blockId, BlobBlockType::UNCOMMITTED_TYPE);
     }
@@ -114,7 +114,7 @@ class BlockList
      *
      * @return void
      */
-    public function addLatestEntry($blockId): void
+    public function addLatestEntry($blockId)
     {
         $this->addEntry($blockId, BlobBlockType::LATEST_TYPE);
     }

@@ -65,7 +65,7 @@ class GetContainerPropertiesResult
      *
      * @return void
      */
-    public function setLeaseStatus($leaseStatus): void
+    public function setLeaseStatus($leaseStatus)
     {
         $this->leaseStatus = $leaseStatus;
     }
@@ -87,7 +87,7 @@ class GetContainerPropertiesResult
      *
      * @return void
      */
-    public function setLeaseState($leaseState): void
+    public function setLeaseState($leaseState)
     {
         $this->leaseState = $leaseState;
     }
@@ -109,7 +109,7 @@ class GetContainerPropertiesResult
      *
      * @return void
      */
-    public function setLeaseDuration($leaseDuration): void
+    public function setLeaseDuration($leaseDuration)
     {
         $this->leaseDuration = $leaseDuration;
     }
@@ -131,7 +131,7 @@ class GetContainerPropertiesResult
      *
      * @return void
      */
-    public function setPublicAccess($publicAccess): void
+    public function setPublicAccess($publicAccess)
     {
         Validate::isTrue(
             PublicAccessType::isValid($publicAccess),
